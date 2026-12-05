@@ -36,6 +36,12 @@ Mounty 1.8.0 adds an opt-in **Mounty · Flexoki** palette for dark and light. On
 
 Colours come from [Flexoki](https://stephango.com/flexoki) by Steph Ango (kepano/flexoki-obsidian, MIT); the notice is embedded in the CSS and the snippet. Flexoki's light-mode cyan links (4.43:1) and green H4/underline (4.39:1) are kept as published and sit just under 4.5:1 on its paper background; dark mode passes.
 
+## Try Mounty Survey
+
+[Mounty Survey](snippets/mounty-survey.css) is an optional writing preset for Reading view and Live Preview. It keeps Mounty’s palette and prose fonts. Second-level headings get compact uppercase lettering and a fine ruler; Markdown dividers get a small ridge at the centre. Note callouts use a short margin rail, code blocks gain a top edge, and tables get a stronger header rule and tabular numerals. Code language labels are styled only where Obsidian already displays one. Other callouts, ordinary quotes, frontmatter and the file tree keep their original styling.
+
+With Mounty selected, open **Settings → Appearance → CSS snippets**, open the snippets folder, copy in `mounty-survey.css`, refresh the list and enable **mounty-survey**. No plugin is needed. It works in light and dark mode; disable the snippet for Classic, or before switching to another theme. The marks are CSS only and do not change note contents.
+
 ## Install Mounty 1.8.0
 
 Source: https://github.com/sonlndv/Mounty . Release files: https://github.com/sonlndv/Mounty/releases/tag/1.8.0 .
