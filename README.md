@@ -40,13 +40,17 @@ Colours come from [Flexoki](https://stephango.com/flexoki) by Steph Ango (kepano
 
 [Mounty Survey](snippets/mounty-survey.css) is an optional writing preset for Reading view and Live Preview. It keeps Mounty’s palette and prose fonts. Second-level headings get compact uppercase lettering and a fine ruler; Markdown dividers get a small ridge at the centre. Note callouts use a short margin rail, code blocks gain a top edge, and tables get a stronger header rule and tabular numerals. Code language labels are styled only where Obsidian already displays one. Other callouts, ordinary quotes, frontmatter and the file tree keep their original styling.
 
-With Mounty selected, open **Settings → Appearance → CSS snippets**, open the snippets folder, copy in `mounty-survey.css`, refresh the list and enable **mounty-survey**. No plugin is needed. It works in light and dark mode; disable the snippet for Classic, or before switching to another theme. The marks are CSS only and do not change note contents.
+Survey is **bundled in Mounty 1.9.0** and off by default. No CSS file needs copying:
 
-## Install Mounty 1.8.0
+- **For the vault:** with the optional Style Settings plugin enabled, open **Settings → Style Settings → Mounty → Mounty · Survey writing preset** and turn it on. Turn it off for Classic.
+- **For one note, no plugin:** add `mounty-survey` to the note’s `cssclasses` list property. Remove that value to return to Classic if the vault-wide toggle is off.
+- **Already using the old snippet?** Turn off `mounty-survey` in **Settings → Appearance → CSS snippets** before using the bundled controls. The standalone file remains available for plugin-free, vault-wide use.
 
-Source: https://github.com/sonlndv/Mounty . Release files: https://github.com/sonlndv/Mounty/releases/tag/1.8.0 .
+## Install or update Mounty 1.9.0
 
-Community submissions are **planned, not submitted or approved**. Until Obsidian publishes the new listing, use the manual route or keep the equal Omarchy community installation. Only use community search for Mounty after actual approval.
+In **Settings → Appearance → Themes → Manage**, select the community theme **Mounty**. Use **Check for updates** for an existing installation and apply the Mounty update. Omarchy is a separate listing; updating it does not install Mounty 1.9.0. Classic remains selected unless you opt into Survey.
+
+Source: https://github.com/sonlndv/Mounty . Release files: https://github.com/sonlndv/Mounty/releases/tag/1.9.0 .
 
 For a manual installation, place `theme.css`, `manifest.json`, `OFL-Geist.txt`, `OFL-SpaceMono.txt` and `LICENSE` directly under `<vault>/.obsidian/themes/Mounty/`, then select **Mounty** in Settings → Appearance. The manifest and folder names must match. Keep the existing Omarchy theme alongside as a fallback; do not rename only its manifest or reset preferences.
 
@@ -62,8 +66,8 @@ Retained native QA used Obsidian 1.14.5. Physical mobile/IME, detached windows a
 
 ## Source and licences
 
-`theme.css` is directly loadable, unobfuscated CSS source; this repository needs no build or dependency installation. The shared generator remains in the [original repository](https://github.com/sonlndv/obsidian-omarchy-theme), keeping the Omarchy and Mounty distributions equal at matching releases.
+`theme.css` loads directly, with no build required to use it. The shared Classic base comes from the [original repository](https://github.com/sonlndv/obsidian-omarchy-theme). After editing the standalone Survey snippet, run `python3 scripts/bundle-survey.py` to refresh the gated copy in the Mounty distribution.
 
-Original author: Le Son. [MIT LICENSE](LICENSE), with the full [Geist](OFL-Geist.txt) and [Space Mono](OFL-SpaceMono.txt) copyright/OFL notices retained and also embedded in CSS. Release tag **1.8.0** matches the root manifest; its raw assets are `manifest.json`, `theme.css` and the optional `mounty-flexoki.css` snippet.
+Original author: Le Son. [MIT LICENSE](LICENSE), with the full [Geist](OFL-Geist.txt) and [Space Mono](OFL-SpaceMono.txt) copyright/OFL notices retained and also embedded in CSS. Release tag **1.9.0** matches the root manifest; use `manifest.json` and `theme.css` for the theme or the optional standalone snippets for manual setup.
 
 See [listing copy and official-submission steps](docs/COMMUNITY-LISTINGS.md). GitHub publication is not Obsidian directory approval or proof that a particular vault has activated the theme.
